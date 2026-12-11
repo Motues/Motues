@@ -1,13 +1,13 @@
-## 我的名字叫Motues，可以叫我小M。
-
-目前正在朝着自己喜欢的方向前进！
+<div align="center">
+  <img src="./logo.svg" width="220" alt="Motues Logo" />
+</div>
 
 ## 关于我的一些事情
 
-- 🌈旅游，看电影，探索生活！
-- 🌸听歌--[一起去看日出吧](https://music.163.com/#/mv?id=14719419)!
-- 💻下雨天开一盏灯，写写代码！
-- 🤖焊板，修车，[RMer](https://www.robomaster.com/)！
-- 🌲拥有一个小小的 Minecraft 服务器！
+- 🌈 旅游，[拍照](https://gallery.motues.top)，探索[生活](https://blog.motues.top)！
+- 🌸 听歌——[一起去看日出吧](https://music.163.com/#/mv?id=14719419)!
+- 💻 开一盏灯，写写代码！
+- 🤖 焊板，修车，[RMer](https://www.robomaster.com/)！
+- 🌲 拥有一个小小的 [Minecraft 服务器](https://mc.motues.top)！
 
-欢迎来我的[主页](https://www.motues.top/)玩咯！
+>  正在朝着自己喜欢的方向前进！
